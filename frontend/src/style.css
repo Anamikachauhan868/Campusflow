@@ -1,0 +1,16 @@
+body{margin:0;font-family:system-ui,sans-serif;background:#f3f5f9;color:#14213d}
+#root{display:flex;min-height:100vh}
+nav{width:200px;background:#14213d;color:#fff;padding:16px}
+nav a{display:block;color:#fff;text-decoration:none;padding:10px;border-radius:6px}
+nav a.active{background:#2f5bd7}
+main{flex:1;padding:24px;overflow-x:auto}
+form{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+input,select,button{padding:8px 12px;border:1px solid #ccd;border-radius:6px}
+button{background:#2f5bd7;color:#fff;cursor:pointer}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #e3e6ee}
+.cards{display:flex;flex-wrap:wrap;gap:16px}
+.cards div{background:#fff;padding:20px;border-radius:10px;min-width:150px;text-transform:capitalize}
+.cards b{display:block;font-size:36px;color:#2f5bd7}
+.toolbar{display:flex;justify-content:space-between;gap:8px;margin-bottom:16px}
+.toolbar input{flex:1;max-width:420px}
